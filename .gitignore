@@ -3,3 +3,5 @@ dist
 *.log
 .DS_Store
 coverage
+# tsup writes a temp bundled config during builds
+tsup.config.bundled_*.mjs
