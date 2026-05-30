@@ -1,6 +1,6 @@
 {
   "name": "@theresamclaird/playing-cards",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Zero-dependency TypeScript library for modeling playing cards: decks, multi-deck shoes, shuffle, cut, deal, and more.",
   "keywords": [
     "cards",
