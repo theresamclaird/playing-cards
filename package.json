@@ -1,0 +1,51 @@
+{
+  "name": "@theresamclaird/playing-cards",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript library for modeling playing cards: decks, multi-deck shoes, shuffle, cut, deal, and more.",
+  "keywords": [
+    "cards",
+    "playing-cards",
+    "deck",
+    "shoe",
+    "shuffle",
+    "fisher-yates",
+    "poker",
+    "blackjack",
+    "typescript"
+  ],
+  "author": "Theresa McLaird",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.5",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.5"
+  }
+}

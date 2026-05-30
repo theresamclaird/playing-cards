@@ -1,0 +1,9 @@
+# Whitelist approach is handled by the "files" field in package.json (dist only).
+# This file is a belt-and-suspenders guard so source/tests/config never ship.
+src
+test
+*.config.ts
+tsconfig.json
+DESIGN.md
+.github
+coverage
